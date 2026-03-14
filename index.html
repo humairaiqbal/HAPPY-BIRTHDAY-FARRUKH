@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Maharani</title>
+
+  <!-- Google Fonts: Playfair Display (Headers) & Outfit (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- GSAP & Lenis via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+
+<body>
+  <canvas id="sparkle-canvas" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 9999;"></canvas>
+
+  <main class="app-container">
+
+    <!-- Block A: The Gay Icon -->
+    <section class="block block-a" id="block-a">
+      <div class="content-wrapper">
+        <h1 class="fancy-title fade-up" style="font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.1;">HAPPY<br>BIRTHDAY TO THE<br>PROUDEST GAY FARRUKH</h1>
+        <p class="subtitle fade-up">Living his truth (ironically).</p>
+        <div class="floating-text float-element fade-up text-center" style="position: relative; margin-top: 2rem; font-size: clamp(2rem, 5vw, 4rem); color: var(--rose-pink); text-shadow: 0 4px 10px rgba(0,0,0,0.1); z-index: 10;">my favourite gay icon</div>
+
+        <div class="gallery-grid">
+          <!-- Original comment thread removed per user request -->
+
+          <div class="image-wrapper img-1 parallax-img" style="background-image: url('./farrukh.jpg');">
+            <span class="emoji-overlay fade-up"
+              style="top: -20px; left: -20px; font-size: 3.5rem; transform: rotate(-15deg);">👑</span>
+            <span class="emoji-overlay fade-up"
+              style="bottom: -20px; right: -20px; font-size: 3.5rem; transform: rotate(20deg);">💅</span>
+            <span class="emoji-overlay fade-up"
+              style="top: 30%; right: -30px; font-size: 3rem; transform: rotate(10deg);">💃</span>
+            <span class="emoji-overlay fade-up"
+              style="bottom: 20%; left: -25px; font-size: 3rem; transform: rotate(-10deg);">🎂</span>
+            <span class="emoji-overlay fade-up"
+              style="top: -10px; right: 20%; font-size: 2.5rem; transform: rotate(5deg);">🥳</span>
+          </div>
+          <div class="image-wrapper img-2 parallax-img"
+            style="background-image: url('https://images.unsplash.com/photo-1520113412536-ea3faabc4184?q=80&w=800&auto=format&fit=crop');">
+          </div>
+
+          <div class="floating-text float-element">Authenticity</div>
+          <div class="floating-text float-element" style="left: 10%; bottom: 20%;">Unapologetic</div>
+          
+          <div class="image-wrapper img-3 parallax-img" style="background-image: url('./chat%20number%201.jpeg'); width: 25%; height: 40%; top: 45%; right: 2%; z-index: 3; transform: rotate(-5deg); box-shadow: 0 10px 20px rgba(0,0,0,0.15); background-size: contain; background-position: center; background-repeat: no-repeat; background-color: rgba(255,255,255,0.8); border-radius: 16px;"></div>
+          <div class="image-wrapper img-4 parallax-img" style="background-image: url('./chat%20number%202.jpeg'); width: 25%; height: 40%; top: 15%; left: 0%; z-index: 3; transform: rotate(5deg); box-shadow: 0 10px 20px rgba(0,0,0,0.15); background-size: contain; background-position: center; background-repeat: no-repeat; background-color: rgba(255,255,255,0.8); border-radius: 16px;"></div>
+          <img src="./khan.jpeg" alt="Khan" class="parallax-img float-element fade-up" style="position: absolute; top: 38%; left: 26%; width: 22%; object-fit: contain; z-index: 4; transform: rotate(-6deg); box-shadow: 0 10px 20px rgba(0,0,0,0.15); border-radius: 16px;">
+        </div>
+
+        <div class="extra-gay-content fade-up" style="margin-top: 6rem; position: relative; z-index: 10;">
+          <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem;">
+            <img src="./gay 1.jpeg" alt="Gay 1" class="fade-up parallax-img" style="width: 25%; max-height: 400px; object-fit: cover; border-radius: 12px; box-shadow: 0 15px 30px rgba(0,0,0,0.1); transform: rotate(-2deg);" />
+            <img src="./gay 2.jpeg" alt="Gay 2" class="fade-up parallax-img" style="width: 25%; max-height: 400px; object-fit: cover; border-radius: 12px; box-shadow: 0 15px 30px rgba(0,0,0,0.1); transform: rotate(3deg);" />
+            <img src="./gay 3.jpeg" alt="Gay 3" class="fade-up parallax-img" style="width: 25%; max-height: 400px; object-fit: cover; border-radius: 12px; box-shadow: 0 15px 30px rgba(0,0,0,0.1); transform: rotate(-1deg);" />
+          </div>
+          
+          <div class="text-center" style="margin-top: 4rem;">
+            <p class="subtitle fade-up" style="font-size: 1.5rem; color: var(--text-dark); font-family: var(--font-header); font-style: italic; margin-bottom: 1rem;">
+              as you are gay for him, so i thought why not add him as well
+            </p>
+            <p class="subtitle fade-up" style="font-size: 2.2rem; color: var(--rose-pink); font-family: var(--font-header); font-weight: 600;">
+              منہ میں پانی آگیا ہوگا ہینااااااا!!!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Block B: The Chats (now Chronicles Image Gallery) -->
+    <section class="block block-b" id="block-b" style="min-height: 120vh; display: block; padding-top: 8rem;">
+      <div class="content-wrapper">
+        <h2 class="fancy-title text-center fade-up" style="margin-bottom: 4rem;">Chronicles of<br>Chaos</h2>
+
+        <div class="chronicles-gallery" style="position: relative; width: 100%; height: 80vh;">
+          <!-- Randomly scattered uncropped images adjusted from user instructions -->
+          <!-- Reel spam -->
+          <img src="./reel spam.jpeg" alt="Reel Spam" class="parallax-img fade-up float-element" style="position: absolute; top: 10%; left: 2%; width: 22%; height: auto; max-height: 90%; object-fit: contain; transform: rotate(2deg); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.1)); border-radius: 12px; z-index: 2;" />
+          <div class="fade-up float-element" style="position: absolute; top: 0%; left: 0%; transform: rotate(-10deg); color: #fff; text-shadow: 0 0 10px #ffb6c1, 0 0 20px #ff69b4, 0 0 30px #ff1493; font-family: var(--font-header); font-size: clamp(1.2rem, 3vw, 2.5rem); font-style: italic; z-index: 6; font-weight: bold; pointer-events: none;">reel spamming<br>i love</div>
+          
+          <!-- Crush -->
+          <img src="./crush.jpeg" alt="Crush" class="parallax-img fade-up float-element" style="position: absolute; top: 15%; left: 30%; width: 25%; object-fit: contain; transform: rotate(-3deg); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.1)); border-radius: 12px; z-index: 3;" />
+          <div class="fade-up float-element" style="position: absolute; top: 25%; left: 32%; width: 20%; text-align: center; transform: rotate(-5deg); color: #fff; text-shadow: 0 0 10px #d4af37, 0 0 20px #ffd700, 0 0 30px #ff8c00; font-family: var(--font-header); font-size: clamp(1rem, 2.5vw, 2rem); font-style: italic; z-index: 6; font-weight: bold; pointer-events: none;">kabhi lesbian kabhi gay,<br>queer of hormuzz</div>
+          
+          <!-- Salman -->
+          <img src="./salman.jpeg" alt="Salman" class="parallax-img fade-up float-element" style="position: absolute; top: 40%; left: 60%; width: 24%; object-fit: contain; transform: rotate(4deg); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.1)); border-radius: 12px; z-index: 4;" />
+          <div class="fade-up float-element" style="position: absolute; top: 45%; left: 62%; transform: rotate(8deg); color: #fff; text-shadow: 0 0 10px #e6e6fa, 0 0 20px #dda0dd, 0 0 30px #9370db; font-family: var(--font-header); font-size: clamp(1.2rem, 3vw, 2.2rem); font-style: italic; z-index: 6; font-weight: bold; pointer-events: none;">freakyyyy<br>bewafarukhh</div>
+          
+          <!-- Watch -->
+          <img src="./watch.jpeg" alt="Watch" class="parallax-img fade-up float-element" style="position: absolute; top: 25%; left: 45%; width: 14%; object-fit: contain; transform: rotate(-8deg); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.1)); border-radius: 12px; z-index: 5;" />
+          
+          <!-- Song -->
+          <img src="./song.jpeg" alt="Song" class="parallax-img fade-up float-element" style="position: absolute; bottom: 0%; left: 40%; width: 22%; object-fit: contain; transform: rotate(6deg); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.1)); border-radius: 12px; z-index: 5;" />
+          <div class="fade-up float-element" style="position: absolute; bottom: 5%; left: 38%; width: 25%; text-align: center; transform: rotate(2deg); color: #fff; text-shadow: 0 0 10px #98fb98, 0 0 20px #00fa9a, 0 0 30px #3cb371; font-family: var(--font-header); font-size: clamp(1rem, 2.2vw, 1.8rem); font-style: italic; z-index: 6; font-weight: bold; pointer-events: none;">my fav partner in<br>movies, songs discussion</div>
+          
+          <!-- Apple Man randomly fit elsewhere -->
+          <img src="./apple man.jpeg" alt="Apple Man" class="parallax-img fade-up float-element" style="position: absolute; top: -10%; right: 10%; width: 18%; object-fit: contain; transform: rotate(-12deg); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.1)); border-radius: 12px; z-index: 2;" />
+          
+          <!-- Pigeon randomly fit elsewhere -->
+          <img src="./br pigeon.jpeg" alt="BR Pigeon" class="parallax-img fade-up float-element" style="position: absolute; bottom: -5%; right: 5%; width: 20%; object-fit: contain; transform: rotate(15deg); filter: drop-shadow(0 15px 25px rgba(0,0,0,0.1)); border-radius: 12px; z-index: 1;" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Block C: Pegham Ilal Princess -->
+    <section class="block block-c" id="block-c">
+      <div class="content-wrapper editorial-layout">
+        <div class="editorial-text fade-up" style="position: relative;">
+          <!-- Letter paper aesthetic -->
+          <div style="background-color: #fffaf0; border: 1px solid #dcdcdc; box-shadow: 0 15px 35px rgba(0,0,0,0.08); padding: 3rem 2.5rem; border-radius: 4px; position: relative; overflow: hidden; transform: rotate(-1deg);">
+            <!-- Subtle ruled lines for letter effect -->
+            <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: repeating-linear-gradient(transparent, transparent 31px, rgba(0,0,0,0.05) 31px, rgba(0,0,0,0.05) 32px); pointer-events: none;"></div>
+            <!-- Red margin line -->
+            <div style="position: absolute; top: 0; left: 15%; width: 2px; height: 100%; background-color: rgba(255,105,180,0.3); pointer-events: none;"></div>
+            
+            <h2 class="fancy-title" style="font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 2rem; color: var(--rose-pink); position: relative; z-index: 2;">pegham ilal<br>princess</h2>
+            
+            <p class="body-text" style="font-size: 1.15rem; line-height: 2; position: relative; z-index: 2; font-family: var(--font-header); font-style: italic; color: #4a4a4a; padding-left: 1rem;">
+              hehehe. Pehli dfa Website bnarhi. ai hai lekn phir bhi. bhth dimagh lagaya hai mae ne bhi. plan bhth kch tha lekn rehgya nhi hopaya. lekn koi nhi next pe achi bnalungi haha. I dont know what you are goin through. lekn meri dua hai hr masla solve krloe tum. yaad rkhna meeting krni hai ham ne summers mae, sahi salamat rehna tab tak 😝
+            </p>
+          </div>
+        </div>
+        <div class="video-container parallax-img" style="position: relative;">
+          <!-- Custom video replace - removed muted and added controls -->
+          <video src="./soni sawani.mp4" autoplay loop controls playsinline style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;"></video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Block D: The Queen -->
+    <section class="block block-d" id="block-d">
+      <div class="border-frame">
+        <div class="content-wrapper text-center">
+          <span class="kicker fade-up">To the one and only who calls me</span>
+          <h1 class="royal-title fade-up" style="font-size: clamp(3rem, 8vw, 6rem);">Maharani sometimes hehehe</h1>
+          <p class="royal-text fade-up">Happy Birthday to da realllll princess.<br>May your reign be longggggg, your outfits be slayinggggggg 💅, and may you start loving chai as an addiction (yk? no ydk!)</p>
+          <div class="ornament fade-up">✧</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="./main.js" type="module"></script>
+</body>
+
+</html>
